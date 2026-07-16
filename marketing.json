@@ -1,0 +1,7 @@
+{
+  "name": "DriftLock",
+  "tagline": "Authenticated replay-safe frames for networks that disappear.",
+  "github": "https://github.com/AmSach/driftlock",
+  "devto": "docs/blog-post.md",
+  "crosspost_status": "draft only; no external credentials available in this run"
+}
